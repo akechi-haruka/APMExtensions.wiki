@@ -19,12 +19,18 @@ Additionally:
 
 # Guides
 
-| What do you want to do?                                                                    | Link |
-|--------------------------------------------------------------------------------------------|------|
-| I want to run one or more APM games[^1] on a non-dedicated setup                           | [Link](010-%E2%80%90-APM-only)    |
+| What do you want to do?                                                                    | Link                           |
+|--------------------------------------------------------------------------------------------|--------------------------------|
+| I want to run one or more APM games[^1] on a non-dedicated setup                           | [Link](010-%E2%80%90-APM-only) |
 | I want to run the above AND/OR one or more non-APM SEGA games on a non-dedicated setup     | [Link](020-‐-Non‐APM-games)    |
-| I want to run the above AND/OR one or more non-APM non-SEGA games on a non-dedicated setup | [Link](030-‐-Non‐SEGA-games)    |
-| I want to run any combination of the above on a **dedicated setup** ("cabinet")            | TODO    |
+| I want to run the above AND/OR one or more non-APM non-SEGA games on a non-dedicated setup | [Link](030-‐-Non‐SEGA-games)   |
+| I want to run any combination of the above on a **dedicated setup** ("cabinet")            | TODO                           |
+
+# Other Pages
+
+* Configuring extra features (AppEx) - TODO
+* Adding or creating in-game guides - TODO
+* [Troubleshooting](090-‐-Troubleshooting)
 
 [^1]: An APM game is an arcade game from SEGA that is integrated with APMv3 and not a dedicated cabinet. For a list,
 see: https://apm.sega.jp/ver3/title/index/
