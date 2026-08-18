@@ -30,6 +30,7 @@ Additionally:
 
 * Configuring extra features (AppEx) - TODO
 * Adding or creating in-game guides - TODO
+* Linking up EXMoney to non-SEGA games - TODO
 * [Troubleshooting](090-‐-Troubleshooting)
 
 [^1]: An APM game is an arcade game from SEGA that is integrated with APMv3 and not a dedicated cabinet. For a list,
