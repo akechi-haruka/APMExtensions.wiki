@@ -21,7 +21,7 @@ Additionally:
 
 | What do you want to do?                                                                    | Link |
 |--------------------------------------------------------------------------------------------|------|
-| I want to run one or more APM games[^1] on a non-dedicated setup                           | b    |
+| I want to run one or more APM games[^1] on a non-dedicated setup                           | [Link](010-%E2%80%90-APM-only)    |
 | I want to run the above AND/OR one or more non-APM SEGA games on a non-dedicated setup     | c    |
 | I want to run the above AND/OR one or more non-APM non-SEGA games on a non-dedicated setup | d    |
 | I want to run any combination of the above on a **dedicated setup** ("cabinet")            | e    |
