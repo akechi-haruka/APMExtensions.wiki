@@ -11,6 +11,9 @@ Why settle for third-party launchers when you can just use the original one?
 
 Unfortunately you're on your own about the points above.
 
+> [!TIP]
+> You can extract .app and .opt files with [SegaAMFileCmd](https://github.com/akechi-haruka/SegaAMFileLib).
+
 Additionally:
 
 * 1GB of disk space, + space for any games.
