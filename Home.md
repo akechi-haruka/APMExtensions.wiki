@@ -34,7 +34,7 @@ Additionally:
 # Other Pages
 
 * [Configuring extra features (AppEx)](080-‐-AppEx-setup)
-* [Adding or creating in-game guides](081-‐-In-‐-game-guides)
+* [Adding or creating in-game guides](081-‐-In‐game-guides)
 * [Linking up EXMoney to non-SEGA games](082-‐-EXMoney)
 * [Troubleshooting](090-‐-Troubleshooting)
 
