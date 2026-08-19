@@ -71,14 +71,18 @@ files (which may have blank contents).
 
     * It is not recommended to set your entire system locale to Japanese, as that will switch the language in some games
       to Japanese.
-11. Set up your games:
+11. (Optional) If you don't have a touchscreen:
+    1. Run the launcher once via `launch.bat` and exit it. This will create a config file at
+       `BepInEx\config\eu.haruka.gmg.apm.fixes.cfg`.
+    2. Open the file and set `Show Mouse` to `true`
+12. Set up your games:
     1. Create a folder with the following name:
         1. In the game's data, you should find a file called `app.json`. Open it with any text editor.
         2. Look at the 4 letters specified for `subGameId`. The required directory name are the last two letters of the
            game ID, then append `10`. For example, if your subGameId is `SDFU`, your directory name is `FU10`.
     2. Place all game files, including `app.json`, the `App` directory, `movie.wmv`, etc. in that new directory.
     3. Repeat this for each game.
-12. Run `launch.bat`. Make sure to NOT launch `game.bat`. (you may delete that file).
+13. Run `launch.bat`. Make sure to NOT launch `game.bat`. (you may delete that file).
     * If you get ERROR 4104, this is the generic error code for an amdaemon issue. Check amdaemon console and make sure
       all files from the segatools package are present.
     * If you get ERROR 4105, make sure you have a valid ICF1 file in the amfs directory.
@@ -91,16 +95,16 @@ files (which may have blank contents).
       Unity log, `output_log.txt`, may have more information about this.
     * If you get ERROR 0710, the game you were using has crashed. Do not close games with the "X" button or Alt+F4,
       press the button or key defined as HOME in segatools.ini to close a game.
-13. To configure available games, after the system startup check is complete, hit the test button and navigate to
+14. To configure available games, after the system startup check is complete, hit the test button and navigate to
     "Enabled Title Settings" and turn on/off the games you want to be playable.
-14. To configure matching, in the test menu, go to "Matching Settings" and set:
+15. To configure matching, in the test menu, go to "Matching Settings" and set:
     1. Store Versus Group to the same letter as everyone else (this should generally always be A)
     2. Store co-op group to a different number than everyone else (this needs to be communicated to other players, so
        you don't end up with the same number multiple times)
 
     * Some games have their own matching settings in their respective test menus. To get into a game specific test menu,
       press the TEST button while that game is running.
-15. After a game exits, you will be returned to the APMv3 launcher. To get out of the launcher loop, simply
+16. After a game exits, you will be returned to the APMv3 launcher. To get out of the launcher loop, simply
     close/ALT+F4/System Test Mode.
     1. Make sure to exit games with the HOME (or TEST) button. Quitting the currently played game otherwise (ALT+F4, X
        button, etc.) will cause ERROR 0710, requiring you to close the launcher. (Test menu in/out does NOT clear this

@@ -23,3 +23,8 @@
 
 * Some games (SDFH, SDFJ) change the volume of the rear audio channels. After running the games, you can run
   `X:\qxChangeSoundVolume.exe -m 100 -c 100` to restore this.
+
+## Audio settings do not work
+
+* Edit `BepInEx\config\eu.haruka.apm.bananaphone.cfg` and set the correct channels.
+* Edit `BepInEx\config\eu.haruka.apm.exmoneyui.cfg` and set the correct channels.
