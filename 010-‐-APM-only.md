@@ -4,9 +4,11 @@ Setting up the APM menu and APM games
 
 None.
 
-If you want to run APM as "pure"/"vanilla" as possible, you may skip adding BepInEx and APMExtensions. Please note that
-this will require further configuration not listed here, such as having appropriately named .opt files (which may have
-blank contents).
+> [!NOTE]
+> If you want to run APM as "pure"/"vanilla" as possible, you may skip adding BepInEx and APMExtensions.
+>
+> Please note that this will require further configuration not listed here, such as having appropriately named .opt
+files (which may have blank contents).
 
 # Guide
 

@@ -101,7 +101,14 @@ taskkill /F /IM EXMoney.exe
 * Change paths if you have adjusted them.
 * EXMoney handles the display of the volume, e-money and controller buttons.
 
+> [!WARNING]
+> Make sure that you remove the `pause` statement from your games' `launch.bat` files, otherwise nothing will happen
+after the game exits.
+
 # Credits and bookkeeping synchronization (optional)
+
+> [!IMPORTANT]
+> This requires the game to be using amdaemon.exe/sysfile.dat. (ALLS games, some few Nu games)
 
 It is possible to make the APM menu and games share credit and bookkeeping information (i.e. any credits inserted or
 spent in a SEGA game are tracked in the APM menu as well).

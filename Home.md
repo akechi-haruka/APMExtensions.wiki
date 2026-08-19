@@ -14,23 +14,23 @@ Additionally:
 * 1GB of disk space, + space for any games.
 * Windows 8.1+. (I have not tested Windows 11.)
 * No existing disks, devices, drives or network shared on the W:\, X:\ and Y:\ drives.
-  * This is a hard requirement for some APM games, but also makes configuration a lot more straightforward, so this
-    guide lists it as a requirement.
+    * This is a hard requirement for some APM games, but also makes configuration a lot more straightforward, so this
+      guide lists it as a requirement.
 
 # Guides
 
-| What do you want to do?                                                                    | Link                           |
-|--------------------------------------------------------------------------------------------|--------------------------------|
-| I want to run one or more APM games[^1] on a non-dedicated setup                           | [Link](010-%E2%80%90-APM-only) |
-| I want to run the above AND/OR one or more non-APM SEGA games on a non-dedicated setup     | [Link](020-‐-Non‐APM-games)    |
-| I want to run the above AND/OR one or more non-APM non-SEGA games on a non-dedicated setup | [Link](030-‐-Non‐SEGA-games)   |
-| I want to run any combination of the above on a **dedicated setup** ("cabinet")            | TODO                           |
+| What do you want to do?                                                                                                   | Link                         |
+|---------------------------------------------------------------------------------------------------------------------------|------------------------------|
+| I want to run one or more APM games[^1] on a non-dedicated setup                                                          | [Link](010---APM-only)       |
+| I want to run the above AND/OR one or more non-APM SEGA games on a non-dedicated setup                                    | [Link](020-‐-Non‐APM-games)  |
+| I want to run the above AND/OR one or more non-APM non-SEGA games on a non-dedicated setup                                | [Link](030-‐-Non‐SEGA-games) |
+| I want to run any combination of the above on a **dedicated setup** ("cabinet") with a **dedicated** Windows installation | TODO                         |
 
 # Other Pages
 
-* Configuring extra features (AppEx) - TODO
-* Adding or creating in-game guides - TODO
-* Linking up EXMoney to non-SEGA games - TODO
+* [Configuring extra features (AppEx)](080---AppEx-setup)
+* [Adding or creating in-game guides](081---In---game-guides)
+* [Linking up EXMoney to non-SEGA games](082---EXMoney)
 * [Troubleshooting](090-‐-Troubleshooting)
 
 [^1]: An APM game is an arcade game from SEGA that is integrated with APMv3 and not a dedicated cabinet. For a list,
