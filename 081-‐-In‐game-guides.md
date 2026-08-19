@@ -1,4 +1,4 @@
-![../Readme/guide.png](../Readme/guide.png)
+![Images/guide.png](Images/guide.png)
 
 Guides (`guide.json`) allow the player to access in-game information while playing.
 
