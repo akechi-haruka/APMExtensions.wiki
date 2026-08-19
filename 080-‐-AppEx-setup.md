@@ -1,4 +1,4 @@
-AppEx (`appex.json`) allows you to configure features provided by APMExtensions for specific games.
+AppEx (`AppEx\config.json`) allows you to configure features provided by APMExtensions for specific games.
 
 # Guide
 
