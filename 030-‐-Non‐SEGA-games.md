@@ -6,7 +6,7 @@ None.
 
 # Guide
 
-1. Follow all steps in the [guide for APM games](...)
+1. Follow all steps in the [guide for APM games](010-‐-APM-only.md)
     * Instead of doing the step "Set up your games", continue here.
 2. In the game directory, create a directory consisting out of two letters which are not "X", followed by `10`. Example:
    `AA10`
@@ -47,7 +47,7 @@ None.
 * `subGameId` must be set to any two letters, and then the two letters from the directory name, for example `ZZAA`, if
   the directory is named `AA10`
 * Any other settings aside game name will have no effect as EMoneyUI is not used.
-    * For advanced setup, which require tools to support it, see [EXMoney](082---EXMoney).
+    * For advanced setup, which require tools to support it, see [EXMoney](082-‐-EXMoney).
 
 8. Create a file named `game.bat`, with content similar to this:
 
@@ -67,4 +67,4 @@ taskkill /F /IM emoneyUI.exe
 
 * Make sure the game executable exists.
 * Change paths if you have adjusted them.
-* To make the "Exit Game" button work, see [Configuring extra features (AppEx)](080---AppEx-setup).
+* To make the "Exit Game" button work, see [Configuring extra features (AppEx)](080-‐-AppEx-setup).
