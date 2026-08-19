@@ -18,3 +18,8 @@
 ## SDGW is missing background music
 
 * Create an empty directory named `SDGW` in the root of your C:\ drive.
+
+## Audio becomes quiet
+
+* Some games (SDFH, SDFJ) change the volume of the rear audio channels. After running the games, you can run
+  `X:\qxChangeSoundVolume.exe -m 100 -c 100` to restore this.
