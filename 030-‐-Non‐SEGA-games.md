@@ -6,7 +6,7 @@ None.
 
 # Guide
 
-1. Follow all steps in the [guide for APM games](010-‐-APM-only.md)
+1. Follow all steps in the [guide for APM games](010-‐-APM-only)
     * Instead of doing the step "Set up your games", continue here.
 2. In the game directory, create a directory consisting out of two letters which are not "X", followed by `10`. Example:
    `AA10`

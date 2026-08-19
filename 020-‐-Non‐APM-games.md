@@ -6,7 +6,7 @@ Setting up non-APM SEGA games
 
 # Guide
 
-1. Follow all steps in the [guide for APM games](010-‐-APM-only.md)
+1. Follow all steps in the [guide for APM games](010-‐-APM-only)
     * Instead of doing the step "Set up your games", continue here.
 2. In the game directory, create a directory based on the last two letters of the game ID.
     * The required directory name are the last two letters of the game ID, then append `10`. For example, for the game
