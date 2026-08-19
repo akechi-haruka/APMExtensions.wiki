@@ -1,4 +1,6 @@
-Welcome to the APMExtensions wiki!
+Why settle for third-party launchers when you can just use the original one?
+
+![https://raw.githubusercontent.com/akechi-haruka/APMExtensions/refs/heads/master/Readme/preview.jpg](https://raw.githubusercontent.com/akechi-haruka/APMExtensions/refs/heads/master/Readme/preview.jpg)
 
 # Requirements (for all)
 
