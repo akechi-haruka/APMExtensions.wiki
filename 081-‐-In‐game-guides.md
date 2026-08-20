@@ -70,14 +70,14 @@ instruction pages or character move lists printed on the cabinet POP or similar.
             * `topleft`(default): Will set the anchor of all content elements to the top-left corner (0,0 is the top
               left corner of the element).
             * `center`: Will set the anchor of all content elements to the center (0,0 is the center of the element).
-            * `buttons`: Specify buttons that will move to different guide pages.
-                * `x`: X position of the button.
-                * `y`: Y position of the button.
-                * `width`: Width of the button.
-                * `height`: Height of the button.
-                * `text`: Text displayed in the button.
-                * `center`: Centers the button horizontally it's coordinates, based on it's width.
-                * `target`: Target page number (First page is 1!) that this button links to.
+        * `buttons`: Specify buttons that will move to different guide pages.
+            * `x`: X position of the button.
+            * `y`: Y position of the button.
+            * `width`: Width of the button.
+            * `height`: Height of the button.
+            * `text`: Text displayed in the button.
+            * `center`: Centers the button horizontally it's coordinates, based on it's width.
+            * `target`: Target page number (First page is 1!) that this button links to.
 
 > [!TIP]
 > Both the `text` setting and external text files can
