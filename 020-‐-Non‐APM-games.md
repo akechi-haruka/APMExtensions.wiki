@@ -120,7 +120,7 @@ place all the files in your launcher directory.
 
 Assuming the game's "amfs" directory is set as `amfs`:
 
-Before `call launch.bat` add:
+In `game.bat`, before `call launch.bat` add:
 
 ```bat
 copy W:\App\amfs\sysfile.dat W:\App\amfs\sysfile_diff.dat
