@@ -8,21 +8,23 @@ Setting up non-APM SEGA games
 
 1. Follow all steps in the [guide for APM games](010-‐-APM-only)
     * Instead of doing the step "Set up your games", continue here.
-2. In the game directory, create a directory based on the last two letters of the game ID.
+2. Open `Apmv3System_Data\GeneralSetting.json` and change `imageRootPath` to the same path as previously specified in
+   segatools' `[vfs] option` setting.
+3. In the game directory, create a directory based on the last two letters of the game ID.
     * The required directory name are the last two letters of the game ID, then append `10`. For example, for the game
       "Chrono Regalia", which has a game ID of `SDEC`, your directory name is `EC10`.
     * You can find the game ID in your game's .app file name, or by looking it up on the internet.
-3. Copy all your game's data in a subdirectory inside the game ID directory named `App`.
-4. Create a blank file in the game directory named `dummy.opt`.
-5. Create a 512x512 PNG image named `icon.png`.
+4. Copy all your game's data in a subdirectory inside the game ID directory named `App`.
+5. Create a blank file in the game directory named `dummy.opt`.
+6. Create a 512x512 PNG image named `icon.png`.
     * This will be displayed in the APM menu.
-6. Create or place a video file of any format named `movie.wmv`.
+7. Create or place a video file of any format named `movie.wmv`.
     * This will be displayed in the APM menu when idle. The first frame will be displayed when starting the game.
     * The video doesn't have to be in wmv format, just the file extension must be named that.
     * Usually you can find PV's for SEGA arcade games on video platforms.
     * If this is not desired, you still need to place a blank/black valid video file. You may use the file located in
       `UtilityGames\Shutdown`.
-7. Create a file named `app.json` with the following content. Fill in the values as you desire:
+8. Create a file named `app.json` with the following content. Fill in the values as you desire:
 
 ```
 {
@@ -77,7 +79,7 @@ Setting up non-APM SEGA games
       be provided by the game itself. APM input and configuration will not work.
     * `merge` has no effect.
 
-8. Create a file named `game.bat`, with content similar to this:
+9. Create a file named `game.bat`, with content similar to this:
 
 ```bat
 taskkill /F /IM amdaemon.exe
