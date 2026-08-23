@@ -26,4 +26,4 @@ AppEx (`AppEx\config.json`) allows you to configure features provided by APMExte
     * `kill_process_name_list`: The names of all processes that should be terminated when "Exit Game" is pressed.
 
 > [!TIP]
-> Guide configuration was moved to a dedicated file, see [Adding or creating in-game guides](081---In---game-guides).
+> Guide configuration was moved to a dedicated file, see [Adding or creating in-game guides](081-‐-In‐game-guides).
