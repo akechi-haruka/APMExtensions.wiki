@@ -28,10 +28,14 @@ instruction pages or character move lists printed on the cabinet POP or similar.
   "pages": [
     {
       "title": "title message 1",
-      "text": "content"
+      "text": "page 1 content"
     },
     {
       "title": "title message 2",
+      "file": "page2.txt"
+    },
+    {
+      "title": "title message 3",
       "file": "logo.png",
       "align": "center",
       "content": {
