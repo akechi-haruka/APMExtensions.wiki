@@ -11,7 +11,7 @@ with [SuperMonkeyLEDs](https://github.com/akechi-haruka/SuperMonkeyLEDs).
        place all the files in your launcher directory.
     2. In `launch.bat`, add following line before `inject -d -k apm3hook.dll APMV3System`\[...\]:
    ```
-   sega835cmd led --set-monkey-channels Green,Red,Blue --set-monkey-translation <translationtable>  0,0,0
+   sega835cmd led --set-monkey-channels Green,Red,Blue --set-monkey-translation <translationtable> 0,0,0
    ```
     3. Replace `<translationtable>` with a comma-seperated list of LED mappings. The mappings are as following:
         * LED TOP: 16-21
