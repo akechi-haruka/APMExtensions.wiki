@@ -26,5 +26,6 @@
 
 ## Audio settings do not work
 
-* Edit `BepInEx\config\eu.haruka.apm.bananaphone.cfg` and set the correct channels.
+* Edit `BepInEx\config\eu.haruka.apm.headphone.apm.cfg` and set the correct channels.
+* Edit `BepInEx\config\eu.haruka.apm.headphone.emui.cfg` and set the correct channels.
 * Edit `BepInEx\config\eu.haruka.apm.exmoneyui.cfg` and set the correct channels.
