@@ -115,7 +115,7 @@ after the game exits.
 It is possible to make the APM menu and games share credit and bookkeeping information (i.e. any credits inserted or
 spent in a SEGA game are tracked in the APM menu as well).
 
-First, download the lastest version of [SegaAmFileCmd](https://github.com/akechi-haruka/SegaAMFileLib/releases) and
+First, download the latest version of [SegaAmFileCmd](https://github.com/akechi-haruka/SegaAMFileLib/releases) and
 place all the files in your launcher directory.
 
 Assuming the game's "amfs" directory is set as `amfs`:
