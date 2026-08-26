@@ -77,7 +77,7 @@ files (which may have blank contents).
        `BepInEx\config\eu.haruka.gmg.apm.fixes.cfg`.
     2. Open the file and set `Show Mouse` to `true`
 12. Set up your games:
-    1. Create a folder with the following name:
+    1. Inside the game directory, create a folder with the following name:
         1. In the game's data, you should find a file called `app.json`. Open it with any text editor.
         2. Look at the 4 letters specified for `subGameId`. The required directory name are the last two letters of the
            game ID, then append `10`. For example, if your subGameId is `SDFU`, your directory name is `FU10`.
