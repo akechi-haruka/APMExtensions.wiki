@@ -19,6 +19,13 @@ instruction pages or character move lists printed on the cabinet POP or similar.
 
 # Writing guides
 
+## With GameGuideEditor
+
+The release package contains GameGuideEditor, a simple tool to create game guide files. Some features may be missing
+from the editor.
+
+## Manually
+
 1. In the `AppEx` directory, create a file named `guide.json` with following content:
 
 ```json
