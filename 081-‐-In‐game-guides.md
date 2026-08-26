@@ -21,8 +21,11 @@ instruction pages or character move lists printed on the cabinet POP or similar.
 
 ## With GameGuideEditor
 
-The release package contains GameGuideEditor, a simple tool to create game guide files. Some features may be missing
+The [release package](https://github.com/akechi-haruka/APMExtensions/releases) contains GameGuideEditor, a simple tool to create game guide files. Some features may be missing
 from the editor.
+
+> [!TIP]
+> The page content can use [Unity Text Formatting](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/StyledText.html). It is not rendered yet in the preview.
 
 ![https://raw.githubusercontent.com/akechi-haruka/APMExtensions/refs/heads/master/Readme/Twvsfyc3LI.png](https://raw.githubusercontent.com/akechi-haruka/APMExtensions/refs/heads/master/Readme/Twvsfyc3LI.png)
 
