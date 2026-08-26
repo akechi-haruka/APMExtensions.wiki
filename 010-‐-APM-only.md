@@ -112,7 +112,7 @@ files (which may have blank contents).
        error)
 
 > [!TIP]
-> Some global settings (audio channels, enabled features) can be configured in `BepInEx\config\eu.haruka.gmg.apm.fixes.cfg`, `eu.haruka.apm.headphone.*.cfg` and `BepInEx\config\eu.haruka.apm.exmoneyui.cfg`.
+> Some global settings (audio channels, enabled features) can be configured in `BepInEx\config\eu.haruka.gmg.apm.fixes.cfg`, `eu.haruka.apm.headphone.*.cfg` and `BepInEx\config\eu.haruka.apm.exmoneyui.cfg`. The launcher and/or eMoneyUI must have been run once for these files to be created.
 
 > [!TIP]
 > To configure extra features, such as LEDs or guides, see [Configuring extra features (AppEx)](080-‐-AppEx-setup).
