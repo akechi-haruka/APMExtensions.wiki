@@ -29,7 +29,7 @@ files (which may have blank contents).
 5. Download [XUnity.AutoTranslator](https://github.com/bbepis/XUnity.AutoTranslator/releases) and place all files in
    `BepInEx`.
     * The download should be named `XUnity.AutoTranslator-BepInEx-5.x.x.zip`. Do not use the "IL2CPP" version.
-6. Download APMCoreFixes from [this repository](https://github.com/akechi-haruka/APMExtensions/releases) and place all
+6. Download APMExtensions from [this repository](https://github.com/akechi-haruka/APMExtensions/releases) and place all
    files from `LauncherDirectory` in the launcher directory.
     * Overwrite any files if asked.
 7. Open `segatools.ini` and set the following:
