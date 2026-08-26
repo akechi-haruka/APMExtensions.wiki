@@ -111,6 +111,9 @@ files (which may have blank contents).
        button, etc.) will cause ERROR 0710, requiring you to close the launcher. (Test menu in/out does NOT clear this
        error)
 
+> [!TIP]
+> To configure extra features, such as LEDs or guides, see [Configuring extra features (AppEx)](080-‐-AppEx-setup).
+
 # Example game directory structure
 
 ```
