@@ -24,7 +24,7 @@ instruction pages or character move lists printed on the cabinet POP or similar.
 The release package contains GameGuideEditor, a simple tool to create game guide files. Some features may be missing
 from the editor.
 
-[![]()](![https://raw.githubusercontent.com/akechi-haruka/APMExtensions/refs/heads/master/Readme/Twvsfyc3LI.png](https://raw.githubusercontent.com/akechi-haruka/APMExtensions/refs/heads/master/Readme/Twvsfyc3LI.png))
+![https://raw.githubusercontent.com/akechi-haruka/APMExtensions/refs/heads/master/Readme/Twvsfyc3LI.png](https://raw.githubusercontent.com/akechi-haruka/APMExtensions/refs/heads/master/Readme/Twvsfyc3LI.png)
 
 ## Manually
 
