@@ -21,6 +21,9 @@ instruction pages or character move lists printed on the cabinet POP or similar.
 
 ## With GameGuideEditor
 
+> [!IMPORTANT]
+> The GameGuideEditor requires a font named "SEGA-NewRodinN B", which can be extracted from the game files with AssetStudio or other Unity tools.
+
 The [release package](https://github.com/akechi-haruka/APMExtensions/releases) contains GameGuideEditor, a simple tool to create game guide files. Some features may be missing
 from the editor.
 
