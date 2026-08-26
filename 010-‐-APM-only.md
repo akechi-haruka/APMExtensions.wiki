@@ -52,6 +52,7 @@ files (which may have blank contents).
        `C:\apm\appdata`.
     7. `[vfs] option` to any desired path where the game data will be stored at. Depending on how many games you want to
        install, this can easily reach 300GB+. This will be referred to as the "game directory".
+        * Avoid choosing the root of a drive. Special hidden directory, such as "System Volume Information" may break things.
     8. (Optional) If you are planning on using a keyboard to play, set the keybindings in the `[io4]` section. You do
        not need to edit these if you are planning to use a controller.
         * Non-APM games will NOT use these bindings.
