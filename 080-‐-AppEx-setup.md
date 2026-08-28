@@ -14,15 +14,16 @@ AppEx (`AppEx\config.json`) allows you to configure features provided by APMExte
   "exit": {
     "kill": false,
     "kill_process_name_list": [
-      "dummy"
+      "dummy.exe"
     ]
   },
   "led": {
-    "ignore": false,
+    "claim": true,
     "block_user_change": false,
     "r": 255,
     "g": 255,
-    "b": 255
+    "b": 255,
+    "ignore": false
   }
 }
 ```
@@ -30,8 +31,9 @@ AppEx (`AppEx\config.json`) allows you to configure features provided by APMExte
 * `version`: currently always 1
 * `exit`: Settings for closing the game
     * `kill`: Allow exiting the game by "killing" the game process (equivalent to ending it in Task Manager)
-    * `kill_process_name_list`: The names of all processes that should be terminated when "Exit Game" is pressed. NOTE: This does not include ".exe", so "game.exe" becomes "game" for the purpose of this setting.
+  * `kill_process_name_list`: The names of all processes that should be terminated when "Exit Game" is pressed.
 * `led`: Cabinet LED settings
+    * `claim`: Claims the LED board. Set this to true only if the game does not use it.
     * `block_user_change`: If true, the player will be unable to use the "Cabinet Lights" option in the "MORE" menu.
     * `ignore`: Ignore the `r`, `g`, `b` settings.
     * `r`, `g`, `b`: Color to which the cabinet LEDs should be set to on game start.
