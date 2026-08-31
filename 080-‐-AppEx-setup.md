@@ -14,7 +14,7 @@ AppEx (`AppEx\config.json`) allows you to configure features provided by APMExte
   "exit": {
     "kill": false,
     "kill_process_name_list": [
-      "dummy.exe"
+      "dummy"
     ]
   },
   "led": {
@@ -30,7 +30,7 @@ AppEx (`AppEx\config.json`) allows you to configure features provided by APMExte
 
 * `version`: currently always 1
 * `exit`: Settings for closing the game
-    * `kill`: Allow exiting the game by "killing" the game process (equivalent to ending it in Task Manager)
+    * `kill`: Allow exiting the game by "killing" the game process (equivalent to ending it in Task Manager). Do not add ".exe".
   * `kill_process_name_list`: The names of all processes that should be terminated when "Exit Game" is pressed.
 * `led`: Cabinet LED settings
     * `claim`: Claims the LED board. Set this to true only if the game does not use it.
